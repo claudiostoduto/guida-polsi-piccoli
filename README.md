@@ -2,7 +2,7 @@
 
 Una sola pagina: dodici orologi per polsi piccoli, con referenze, misure, difetti e link affiliati Amazon. Non è un blog.
 
-Dominio previsto: `guidaperpolsipiccoli.it`
+Dominio: `guidaperpolsipiccoli.it` (registrato su Regery)
 
 ## Modificare la guida
 
@@ -12,6 +12,7 @@ Dominio previsto: `guidaperpolsipiccoli.it`
 
 ## Prima di andare online
 
-- [ ] Acquistare il dominio e collegarlo a GitHub Pages
+- [x] Acquistare il dominio
+- [ ] Impostare i DNS su Regery e attivare GitHub Pages con HTTPS
 - [ ] Aggiungere il dominio ai siti dell'account Affiliazione Amazon
 - [ ] Provare i link: quasi tutti aprono una ricerca per referenza
