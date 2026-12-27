@@ -1,6 +1,6 @@
 # Guida per polsi piccoli
 
-Una sola pagina: ventuno orologi per polsi piccoli, con referenze, misure, difetti e link affiliati Amazon. Non è un blog.
+Una sola pagina: ventidue orologi per polsi piccoli, con referenze, misure, difetti e link affiliati Amazon. Non è un blog.
 
 Dominio: `guidaperpolsipiccoli.it` (registrato su Regery)
 

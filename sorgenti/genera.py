@@ -74,6 +74,10 @@ W = [
   [('RA-AC0Q02L', 'blu'), ('RA-AC0Q01B', 'nero'), ('RA-AC0Q03S', 'altro colore'), ('RA-AC0Q05P', 'albicocca, pelle')],
   'Zaffiro, corona a vite e 200 metri veri: molta sostanza per la cifra.',
   'È il diver più spesso della lista, e su 16,5 cm è al limite.', None, 'https://orientwatch.co.uk/en_GB/brands/orient/orient-mako-40/p/RA-AC0Q02L', 'c'),
+ ('wd1980', 'Watchdives WD1980 39 mm', 'diver', 2, 39, 45.5, 9.6, '100 m', 'Quarzo Seiko VH31, lancetta dei secondi quasi fluida',
+  [('WD1980 V3', 'nero, senza data'), ('WD1980 Day-Date', 'nero, giorno e data')],
+  'Stile militare da Royal Navy, vetro zaffiro e corona a vite. Con 9,6 mm è il diver più sottile della lista, e l’ansa da 20 mm accetta quasi ogni NATO.',
+  'Riprende da vicino il CWC della marina britannica: non è un disegno originale. Controlla che sia la V3, perché le versioni precedenti hanno misure diverse.', None, 'https://watchdives.com/products/watchdives-wd1980-military-watch', 'c'),
  ('snxs', 'Seiko 5 Sports SNXS 37 mm', 'giorno', 2, 37.4, 44.7, 12.5, '100 m', 'Automatico 4R36, circa 41 ore',
   [('SRPK89K1', 'nero'), ('SRPK87K1', 'blu'), ('SRPK91K1', 'avorio')],
   'Il piccolo Seiko di tutti i giorni in versione aggiornata: giorno, data e corona nascosta a ore 4.',
@@ -101,7 +105,7 @@ NERO, BLU, ARG, CREMA = '#1d2629', '#1f4468', '#dfe3e2', '#f2ead6'
 ACC, PELLE, NATO, GOMMA = '#aab4b7', '#7a4a2b', '#59634a', '#2b3437'
 LOOK = {'f91w': ('', GOMMA, 'q'), 'a168': ('', ACC, 'q'), 'gmas2100': ('#36425f', GOMMA, 'otto'),
  'srpj81': (NERO, ACC, 'field'), 'khaki': (NERO, ACC, 'field'), 'murph': (NERO, ACC, 'field'), 'garrison': (NERO, NATO, 'field'), 'laco39': (NERO, PELLE, 'field'),
- 'promaster37': (NERO, GOMMA, 'diver'), 'skx38': (NERO, ACC, 'diver'), 'ny0040': (NERO, GOMMA, 'diver'), 'mako40': (BLU, ACC, 'diver'),
+ 'promaster37': (NERO, GOMMA, 'diver'), 'skx38': (NERO, ACC, 'diver'), 'ny0040': (NERO, GOMMA, 'diver'), 'mako40': (BLU, ACC, 'diver'), 'wd1980': (NERO, NERO, 'diver'),
  'efk200': (BLU, ACC, 'giorno'), 'tsuyosa': ('#2c6b4f', ACC, 'giorno'), 'prx': (BLU, ACC, 'giorno'), 'prxauto': (BLU, ACC, 'giorno'), 'snxs': (NERO, ACC, 'giorno'),
  'bambino': (CREMA, PELLE, 'elegante'), 'maxbill': (ARG, PELLE, 'elegante'), 'marlin': (ARG, GOMMA, 'elegante'), 'cocktail': ('#1f5a44', PELLE, 'elegante')}
 
@@ -192,7 +196,7 @@ page = (QUI / 'modello.html').read_text(encoding='utf-8')
 for k, v in dict(SECS=secs, ROWS=rows, CHIPS=chips, H1=draw(36.4, 44.4, LOOK['srpj81']), H2=draw(41.9, 47.3, LOOK['ny0040']), H3=draw(41, 50, (NERO, ACC, 'diver')),
                  TROPIC='https://amzn.to/3GAelB9', CAL=e(az('calibro digitale 150 mm')), METRO=e(az('metro da sarta')), BARRE=e(az('kit barrette molla cinturino orologio'))).items():
     page = page.replace('{{' + k + '}}', v)
-assert len(W) == 21, 'aggiorna il numero dei modelli nei testi'
+assert len(W) == 22, 'aggiorna il numero dei modelli nei testi'
 assert '{{' not in page
 (QUI.parent / 'index.html').write_text(page, encoding='utf-8')
 print(len(page), len(W), sum(len(w[9]) for w in W))
