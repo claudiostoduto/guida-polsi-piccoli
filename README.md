@@ -1,6 +1,6 @@
 # Guida per polsi piccoli
 
-Una sola pagina: dodici orologi per polsi piccoli, con referenze, misure, difetti e link affiliati Amazon. Non è un blog.
+Una sola pagina: ventuno orologi per polsi piccoli, con referenze, misure, difetti e link affiliati Amazon. Non è un blog.
 
 Dominio: `guidaperpolsipiccoli.it` (registrato su Regery)
 
@@ -16,3 +16,7 @@ Dominio: `guidaperpolsipiccoli.it` (registrato su Regery)
 - [ ] Impostare i DNS su Regery e attivare GitHub Pages con HTTPS
 - [ ] Aggiungere il dominio ai siti dell'account Affiliazione Amazon
 - [ ] Provare i link: quasi tutti aprono una ricerca per referenza
+
+## Foto
+
+Metti una foto tua in `foto/<id>.jpg` (gli id sono in `sorgenti/genera.py`, per esempio `ny0040`) e rilancia `python3 sorgenti/genera.py`: compare da sola nella scheda. Non usare foto prese da Amazon o dai siti dei marchi.

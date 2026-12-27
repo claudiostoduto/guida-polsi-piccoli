@@ -1,4 +1,4 @@
-import html, urllib.parse as U
+import html, math, urllib.parse as U
 from pathlib import Path
 QUI = Path(__file__).parent
 TAG = 'inst080-21'
@@ -54,30 +54,107 @@ W = [
   [('RA-AC0M01S', 'bianco, dettagli oro'), ('RA-AC0M04Y', 'beige, lancette blu'), ('RA-AC0M12L', 'blu, nabuk'), ('RA-AC0M11Y', 'rame, bracciale')],
   'Vetro bombato e aria d’altri tempi. È l’automatico elegante da cui partire.',
   'Per un elegante è spesso, e 30 metri significa tenerlo lontano dall’acqua.', None, 'https://orientwatch.co.uk/en_GB/brands/orient/orient-bambino-38mm/p/RA-AC0M11Y', 'c'),
+ ('garrison', 'Citizen Garrison 37 mm', 'field', 2, 37, 42.5, 9.5, '100 m', 'Eco-Drive solare, giorno e data',
+  [('BM8180-03E', 'nero, nylon verde')],
+  'Corto da ansa ad ansa, sottile, leggibile e senza batteria da cambiare. È il più facile da consigliare a chi parte da zero.',
+  'Vetro minerale, e il cinturino di serie è la parte più debole.', None, 'https://longislandwatch.com/products/citizen-eco-drive-garrison-watch-with-black-dial-and-green-strap-bm8180-03e', 'c'),
+ ('laco39', 'Laco Basic 39 mm', 'field', 2, 39, 46.5, 11.6, '50 m', 'Automatico Laco su base Miyota',
+  [('861988', 'Augsburg, nero, tipo A'), ('861990', 'Aachen, nero, tipo B'), ('862162', 'Aachen, grigio')],
+  'Il classico orologio da pilota tedesco, con vetro zaffiro. Quasi tutto quadrante, quindi si legge al volo.',
+  'Il quadrante così aperto lo fa sembrare più grande dei suoi 39 mm.', None, 'https://www.laco.de/en/watches/pilot-watches-basic/aachen-39/861990', 'c'),
+ ('gmas2100', 'Casio G-Shock GMA-S2100', 'digitale', 2, 42.9, 46.2, 11.2, '200 m', 'Quarzo, circa 3 anni di batteria',
+  [('GMA-S2100-1A', 'nero'), ('GMA-S2100-4A', 'altro colore'), ('GMA-S2100-7A', 'bianco')],
+  'La versione ridotta del G-Shock ottagonale. Pesa 41 grammi e regge acqua e colpi.',
+  'La cassa resta larga: sotto i 16 cm si nota.', None, 'https://www.g-central.com/specs/g-shock-gma-s2100/', 'c'),
+ ('a168', 'Casio A168', 'digitale', 1, 36.3, 38.6, 9.6, 'solo schizzi', 'Quarzo, circa 7 anni di batteria',
+  [('A168WA-1YES', 'argento'), ('A168WA-3AYES', 'verde')],
+  'Più elegante dell’F-91W, con bracciale in acciaio regolabile senza attrezzi e quadrante che si illumina.',
+  'La cassa è in resina cromata e il bracciale leggero può pizzicare i peli.', None, 'https://bdgastore.com/products/a168wa-1q', 'q'),
+ ('mako40', 'Orient Mako 40', 'diver', 2, 39.9, 46.5, 12.8, '200 m', 'Automatico F6722, circa 40 ore',
+  [('RA-AC0Q01B', 'nero'), ('RA-AC0Q02L', 'blu'), ('RA-AC0Q03S', 'altro colore'), ('RA-AC0Q05P', 'albicocca, pelle')],
+  'Zaffiro, corona a vite e 200 metri veri: molta sostanza per la cifra.',
+  'È il diver più spesso della lista, e su 16,5 cm è al limite.', None, 'https://orientwatch.co.uk/en_GB/brands/orient/orient-mako-40/p/RA-AC0Q02L', 'c'),
+ ('snxs', 'Seiko 5 Sports SNXS 37 mm', 'giorno', 2, 37.4, 44.7, 12.5, '100 m', 'Automatico 4R36, circa 41 ore',
+  [('SRPK87K1', 'blu'), ('SRPK89K1', 'nero'), ('SRPK91K1', 'avorio')],
+  'Il piccolo Seiko di tutti i giorni in versione aggiornata: giorno, data e corona nascosta a ore 4.',
+  'Vetro Hardlex, non zaffiro, e 12,5 mm di spessore si sentono.', None, 'https://monochrome-watches.com/introducing-new-improved-seiko-5-sports-snxs-series-srpk87-srpk89-srpk91-specs-price', 'c'),
+ ('maxbill', 'Junghans Max Bill 34 mm', 'elegante', 3, 34, 37.4, 9, 'solo schizzi', 'Carica manuale J805.1',
+  [('027/3700.02', 'argento'), ('027/3701.02', 'argento, numeri')],
+  'Il più corto degli eleganti. Quadrante pulito e bordo sottilissimo: sembra più grande di 34 mm.',
+  'Costa molto per un solo tempo, e va tenuto lontano dall’acqua.', None, 'https://windupwatchshop.com/collections/watches-nos/products/max-bill-hand-winding', 'c'),
+ ('marlin', 'Timex Marlin 34 mm', 'elegante', 2, 34, 41, 10, '30 m', 'Carica manuale',
+  [('TW2R47900', 'argento, pelle nera'), ('TW2W93300', 'marrone, pelle')],
+  'Riedizione di un Timex degli anni Sessanta: il modo più accessibile per avere un elegante a carica manuale.',
+  'Vetro acrilico, che si graffia. La lunghezza è quella dichiarata per la versione al quarzo da 34 mm.', None, 'https://the-gadgeteer.com/2026/10/11/timex-marlin-quartz-34mm-stainless-steel-bracelet-watch/', 'c'),
+ ('cocktail', 'Seiko Presage Cocktail Time 38,5 mm', 'elegante', 2, 38.5, 45.4, 11.8, '50 m', 'Automatico 4R35, circa 41 ore',
+  [('SRPE43J1', 'blu'), ('SRPE41J1', 'altro colore')],
+  'Il quadrante è il motivo per comprarlo: cambia con la luce. In questa misura è più adatto a noi del 40,5 mm.',
+  'Vetro Hardlex, e il quadrante lucido è meno leggibile al sole.', None, 'https://www.seikowatches.com/us-en/products/presage/srpe41j1', 'c'),
 ]
 CAT = [('giorno', 'Tutti i giorni'), ('field', 'Field e pilota'), ('diver', 'Diver e sportivi'), ('elegante', 'Eleganti'), ('digitale', 'Digitali')]
-BUD = {1: 'fino a 50 €', 2: 'circa 150-400 €', 3: 'oltre 400 €'}
+BUD = {1: 'fino a 50 €', 2: 'circa 100-400 €', 3: 'oltre 400 €'}
 f = lambda x: ('%g' % x).replace('.', ',')
 e = html.escape
 
-def draw(d, l, shape, wrist=165, big=''):
-    a = wrist * .33; r = d / 2; y = l / 2; lw = d * .5
-    case = f'<rect x="{-r}" y="{-r}" width="{d}" height="{d}" rx="4" class="k"/>' if shape == 'q' else f'<circle r="{r}" class="k"/><circle r="{r*.8:.1f}" class="q"/><path d="M0 0V{-r*.55:.1f}M0 0H{r*.4:.1f}" class="h"/>'
-    if shape == 'q': case += f'<rect x="{-r*.62:.1f}" y="-7" width="{d*.62:.1f}" height="14" rx="1.5" class="q"/><text y="3.6" text-anchor="middle" class="dg">10:08</text>'
-    return f'<g><rect x="{-lw/2:.1f}" y="-40" width="{lw:.1f}" height="80" class="s"/><rect x="{-lw/2-2:.1f}" y="{-y}" width="{lw+4:.1f}" height="{l}" rx="3" class="k"/>{case}</g>'
+# disegno generico per categoria: quadrante, cinturino, tipo. Non riproduce marchi né dettagli del modello.
+NERO, BLU, ARG, CREMA = '#1d2629', '#1f4468', '#dfe3e2', '#f2ead6'
+ACC, PELLE, NATO, GOMMA = '#aab4b7', '#7a4a2b', '#59634a', '#2b3437'
+LOOK = {'f91w': ('', GOMMA, 'q'), 'a168': ('', ACC, 'q'), 'gmas2100': (NERO, GOMMA, 'otto'),
+ 'srpj81': (NERO, ACC, 'field'), 'khaki': (NERO, NATO, 'field'), 'murph': (NERO, PELLE, 'field'), 'garrison': (NERO, NATO, 'field'), 'laco39': (NERO, PELLE, 'field'),
+ 'promaster37': (NERO, GOMMA, 'diver'), 'skx38': (NERO, ACC, 'diver'), 'ny0040': (NERO, GOMMA, 'diver'), 'mako40': (BLU, ACC, 'diver'),
+ 'efk200': (BLU, ACC, 'giorno'), 'tsuyosa': ('#2c6b4f', ACC, 'giorno'), 'prx': (BLU, ACC, 'giorno'), 'prxauto': (BLU, ACC, 'giorno'), 'snxs': (BLU, ACC, 'giorno'),
+ 'bambino': (CREMA, PELLE, 'elegante'), 'maxbill': (ARG, GOMMA, 'elegante'), 'marlin': (ARG, GOMMA, 'elegante'), 'cocktail': ('#6f9cc0', PELLE, 'elegante')}
+
+def draw(d, l, look):
+    q, s, k = look; r = d / 2; y = l / 2; lw = d * .5; B = '#26363b'; o = []
+    P = lambda R, g: (R * math.sin(math.radians(g)), -R * math.cos(math.radians(g)))
+    seg = lambda r1, r2, g, w, c: '<path d="M%.1f %.1fL%.1f %.1f" stroke="%s" stroke-width="%s" stroke-linecap="round"/>' % (*P(r1, g), *P(r2, g), c, w)
+    o.append(f'<rect x="{-lw/2:.1f}" y="-40" width="{lw:.1f}" height="80" fill="{s}"/>')
+    if s == ACC:
+        o.append('<path d="' + ''.join(f'M{-lw/2:.1f} {t}h{lw:.1f}M{-lw/2:.1f} {-t}h{lw:.1f}' for t in range(int(y) + 1, 40, 4)) + f'M{-lw/6:.1f} -40V40M{lw/6:.1f} -40V40" stroke="#7d888b" stroke-width=".7"/>')
+    elif s != GOMMA: o.append(f'<path d="M{-lw/2+1.4:.1f} -40V40M{lw/2-1.4:.1f} -40V40" stroke="#fff" stroke-opacity=".45" stroke-width=".5" stroke-dasharray="1.6 1.2"/>')
+    cassa = B if s == GOMMA and k in ('q', 'otto') else '#c6ced0'
+    if k == 'q':
+        o.append(f'<rect x="{-r:.1f}" y="{-y:.1f}" width="{d}" height="{l}" rx="5" fill="{cassa}" stroke="{B}" stroke-width=".8"/><rect x="{-r*.76:.1f}" y="{-y*.62:.1f}" width="{d*.76:.1f}" height="{l*.62:.1f}" rx="2" fill="{B}"/><rect x="{-r*.64:.1f}" y="-6.5" width="{d*.64:.1f}" height="13" rx="1" fill="#b9c4ad"/><text y="3.6" text-anchor="middle" class="dg">10:08</text>')
+        return '<g>' + ''.join(o) + '</g>'
+    o.append(f'<path d="M{-lw/2-2.4:.1f} {-y:.1f}h2.6L{-lw/2+1:.1f} 0L{-lw/2+.2:.1f} {y:.1f}h-2.6zM{lw/2+2.4:.1f} {-y:.1f}h-2.6L{lw/2-1:.1f} 0L{lw/2-.2:.1f} {y:.1f}h2.6z" fill="{cassa}" stroke="{B}" stroke-width=".7"/>')
+    o.append(f'<rect x="{r-.6:.1f}" y="-2" width="2.6" height="4" rx=".8" fill="{cassa}" stroke="{B}" stroke-width=".6"/>')
+    chiaro = q in (ARG, CREMA); c = B if chiaro else '#f5f3ea'; R = r * .86
+    if k == 'otto':
+        o.append('<path d="M' + 'L'.join('%.1f %.1f' % P(r * 1.05, 22.5 + 45 * i) for i in range(8)) + f'Z" fill="{cassa}" stroke="#56656a" stroke-width=".8"/>'); R = r * .74
+    else: o.append(f'<circle r="{r:.1f}" fill="{cassa}" stroke="{B}" stroke-width=".8"/>')
+    if k == 'diver':
+        o.append(f'<circle r="{r*.96:.1f}" fill="{q}"/>' + ''.join(seg(r * .84, r * .91, g, .8, '#f5f3ea') for g in range(30, 360, 30)) + '<circle cy="%.1f" r="1.3" fill="#f5f3ea"/>' % (-r * .87)); R = r * .76
+        o.append(f'<circle r="{R:.1f}" fill="{q}" stroke="#c6ced0" stroke-width=".7"/>')
+    else: o.append(f'<circle r="{R:.1f}" fill="{q}"/>')
+    if k == 'field':
+        o += [f'<text x="{P(R*.76, g)[0]:.1f}" y="{P(R*.76, g)[1]+1.7:.1f}" text-anchor="middle" font-size="4.6" font-weight="700" font-family="Barlow" fill="{c}">{g//30 or 12}</text>' for g in range(0, 360, 30)]
+    elif k == 'diver': o += ['<circle cx="%.1f" cy="%.1f" r="1.15" fill="%s"/>' % (*P(R * .82, g), c) for g in range(0, 360, 30)]
+    else: o += [seg(R * (.78 if k == 'elegante' else .74), R * .9, g, .55 if k == 'elegante' else 1.2, c) for g in range(0, 360, 30)]
+    w = 1 if k == 'elegante' else 1.7
+    o += [seg(0, R * .5, 304, w + .3, c), seg(0, R * .74, 48, w, c), seg(-R * .18, R * .78, 200, .4, '#e07a3a' if not chiaro else '#c74a06'), f'<circle r="1.1" fill="{c}"/>']
+    return '<g>' + ''.join(o) + '</g>'
+
+def foto(i, n):
+    # Una foto propria in foto/<id>.jpg compare da sola in cima alla scheda.
+    return f'<img src="foto/{i}.jpg" alt="{e(n)}, foto mia" loading="lazy">' if (QUI.parent / 'foto' / f'{i}.jpg').exists() else ''
+
+def link(i, n, r):
+    return e(dp('B0006FL72E') if i == 'ny0040' else az(n.split(' ')[0] + ' ' + r))
 
 def card(w):
     i, n, c, b, d, l, t, wr, mv, refs, si, no, vid, src, sh = w
-    rr = ''.join(f'<li><a href="{e(dp("B0006FL72E") if i == "ny0040" else az(n.split(" ")[0] + " " + r))}" rel="sponsored nofollow noopener" target="_blank"><b>{e(r)}</b> <span>{e(col)}</span></a></li>' for r, col in refs)
+    rr = ''.join(f'<li><a href="{link(i, n, r)}" rel="sponsored nofollow noopener" target="_blank"><b>{e(r)}</b> <span>{e(col)}</span></a></li>' for r, col in refs)
     v = f'<a href="{vid}">Guarda il mio video</a> · ' if vid else ''
     badge = '<span class="tag">Provato sul canale</span>' if vid or i in ('tsuyosa', 'skx38') else ''
     return f'''<article class="card" id="{i}" data-c="{c}" data-b="{b}" data-l="{l}">
-<svg viewBox="-50 -32 100 64" role="img" aria-label="{e(n)} in scala su un polso"><rect class="arm" x="-50" width="100" y="-27.2" height="54.5"/>{draw(d, l, sh)}</svg>
+{foto(i, n)}<svg viewBox="-50 -32 100 64" role="img" aria-label="Disegno in scala di un orologio con le misure del {e(n)}, su un polso"><rect class="arm" x="-50" width="100" y="-27.2" height="54.5"/>{draw(d, l, LOOK[i])}</svg>
 <div class="in"><h3>{e(n)}</h3><p class="fit" aria-live="polite">Adatto a 16,5 cm</p>{badge}
 <dl><div><dt>Diametro</dt><dd>{f(d)} mm</dd></div><div><dt>Ansa-ansa</dt><dd>{f(l)} mm</dd></div><div><dt>Spessore</dt><dd>{f(t)} mm</dd></div><div><dt>Acqua</dt><dd>{wr}</dd></div></dl>
 <p class="mv">{e(mv)}. Budget: {BUD[b]}.</p>
 <p>{e(si)}</p><p class="no"><b>Il difetto:</b> {e(no)}</p>
-<h4>Referenze su Amazon</h4><ul class="refs">{rr}</ul>
+<a class="vedi" href="{link(i, n, refs[0][0])}" rel="sponsored nofollow noopener" target="_blank">Foto e prezzo su Amazon</a>
+<h4>Referenze</h4><ul class="refs">{rr}</ul>
 <p class="src">{v}<a href="{src}">Fonte delle misure</a></p></div></article>'''
 
 secs = ''.join(f'<section class="grp" data-g="{k}"><h2>{t}</h2><div class="cards">' + ''.join(card(w) for w in W if w[2] == k) + '</div></section>' for k, t in CAT)
@@ -85,9 +162,10 @@ rows = ''.join(f'<tr data-l="{w[5]}"><td class="name"><a href="#{w[0]}">{e(w[1])
 chips = '<button type="button" id="c-tutti" data-f="tutti" aria-pressed="true">Tutti</button>' + ''.join(f'<button type="button" id="c-{k}" data-f="{k}" aria-pressed="false">{t}</button>' for k, t in CAT)
 
 page = (QUI / 'modello.html').read_text(encoding='utf-8')
-for k, v in dict(SECS=secs, ROWS=rows, CHIPS=chips, H1=draw(36.4, 44.4, 'c'), H2=draw(41.9, 47.3, 'c'), H3=draw(41, 50, 'c'),
+for k, v in dict(SECS=secs, ROWS=rows, CHIPS=chips, H1=draw(36.4, 44.4, LOOK['srpj81']), H2=draw(41.9, 47.3, LOOK['ny0040']), H3=draw(41, 50, (NERO, ACC, 'diver')),
                  TROPIC='https://amzn.to/3GAelB9', CAL=e(az('calibro digitale 150 mm')), METRO=e(az('metro da sarta')), BARRE=e(az('kit barrette molla cinturino orologio'))).items():
     page = page.replace('{{' + k + '}}', v)
+assert len(W) == 21, 'aggiorna il numero dei modelli nei testi'
 assert '{{' not in page
 (QUI.parent / 'index.html').write_text(page, encoding='utf-8')
 print(len(page), len(W), sum(len(w[9]) for w in W))
