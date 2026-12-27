@@ -51,7 +51,7 @@ W = [
   'Quadrante lavorato e carica che supera il fine settimana.',
   'Costa parecchio più del quarzo. Lunghezza riferita alla cassa della versione al quarzo.', None, 'https://watchesbysjx.com/2023/06/tissot-prx-powermatic-80-35-mm.html', 'c'),
  ('bambino', 'Orient Bambino 38 mm', 'elegante', 2, 38.4, 44, 12.5, '30 m', 'Automatico F6724, circa 40 ore',
-  [('RA-AC0M01S', 'bianco, dettagli oro'), ('RA-AC0M04Y', 'beige, lancette blu'), ('RA-AC0M12L', 'blu, nabuk'), ('RA-AC0M11Y', 'rame, bracciale')],
+  [('RA-AC0M04Y', 'beige, lancette blu'), ('RA-AC0M01S', 'bianco, dettagli oro'), ('RA-AC0M12L', 'blu, nabuk'), ('RA-AC0M11Y', 'rame, bracciale')],
   'Vetro bombato e aria d’altri tempi. È l’automatico elegante da cui partire.',
   'Per un elegante è spesso, e 30 metri significa tenerlo lontano dall’acqua.', None, 'https://orientwatch.co.uk/en_GB/brands/orient/orient-bambino-38mm/p/RA-AC0M11Y', 'c'),
  ('garrison', 'Citizen Garrison 37 mm', 'field', 2, 37, 42.5, 9.5, '100 m', 'Eco-Drive solare, giorno e data',
@@ -63,7 +63,7 @@ W = [
   'Il classico orologio da pilota tedesco, con vetro zaffiro. Quasi tutto quadrante, quindi si legge al volo.',
   'Il quadrante così aperto lo fa sembrare più grande dei suoi 39 mm.', None, 'https://www.laco.de/en/watches/pilot-watches-basic/aachen-39/861990', 'c'),
  ('gmas2100', 'Casio G-Shock GMA-S2100', 'digitale', 2, 42.9, 46.2, 11.2, '200 m', 'Quarzo, circa 3 anni di batteria',
-  [('GMA-S2100-1A', 'nero'), ('GMA-S2100-4A', 'altro colore'), ('GMA-S2100-7A', 'bianco')],
+  [('GMA-S2100BA-2A1', 'blu navy'), ('GMA-S2100-1A', 'nero'), ('GMA-S2100-4A', 'altro colore'), ('GMA-S2100-7A', 'bianco')],
   'La versione ridotta del G-Shock ottagonale. Pesa 41 grammi e regge acqua e colpi.',
   'La cassa resta larga: sotto i 16 cm si nota.', None, 'https://www.g-central.com/specs/g-shock-gma-s2100/', 'c'),
  ('a168', 'Casio A168', 'digitale', 1, 36.3, 38.6, 9.6, 'solo schizzi', 'Quarzo, circa 7 anni di batteria',
@@ -78,10 +78,10 @@ W = [
   [('SRPK89K1', 'nero'), ('SRPK87K1', 'blu'), ('SRPK91K1', 'avorio')],
   'Il piccolo Seiko di tutti i giorni in versione aggiornata: giorno, data e corona nascosta a ore 4.',
   'Vetro Hardlex, non zaffiro, e 12,5 mm di spessore si sentono.', None, 'https://monochrome-watches.com/introducing-new-improved-seiko-5-sports-snxs-series-srpk87-srpk89-srpk91-specs-price', 'c'),
- ('maxbill', 'Junghans Max Bill 34 mm', 'elegante', 3, 34, 37.4, 9, 'solo schizzi', 'Carica manuale J805.1',
-  [('027/3700.02', 'argento'), ('027/3701.02', 'argento, numeri')],
+ ('maxbill', 'Junghans Max Bill 34 mm', 'elegante', 3, 34, 37.4, 10, '50 m', 'Automatico J800.1, circa 38 ore',
+  [('027/4107.02', 'argento, data'), ('027/3700.02', 'carica manuale'), ('027/3701.02', 'manuale, numeri')],
   'Il più corto degli eleganti. Quadrante pulito e bordo sottilissimo: sembra più grande di 34 mm.',
-  'Costa molto per un solo tempo, e va tenuto lontano dall’acqua.', None, 'https://windupwatchshop.com/collections/watches-nos/products/max-bill-hand-winding', 'c'),
+  'Costa molto per un orologio così semplice. La lunghezza è quella della versione a carica manuale, sempre da 34 mm.', None, 'https://www.montredo.com/products/junghans-max-bill-automatic-silver-34mm-6-35127', 'c'),
  ('marlin', 'Timex Marlin 34 mm', 'elegante', 2, 34, 41, 10, '30 m', 'Carica manuale',
   [('TW2R47900', 'argento, pelle nera'), ('TW2W93300', 'marrone, pelle')],
   'Riedizione di un Timex degli anni Sessanta: il modo più accessibile per avere un elegante a carica manuale.',
@@ -99,11 +99,11 @@ e = html.escape
 # disegno generico per categoria: quadrante, cinturino, tipo. Non riproduce marchi né dettagli del modello.
 NERO, BLU, ARG, CREMA = '#1d2629', '#1f4468', '#dfe3e2', '#f2ead6'
 ACC, PELLE, NATO, GOMMA = '#aab4b7', '#7a4a2b', '#59634a', '#2b3437'
-LOOK = {'f91w': ('', GOMMA, 'q'), 'a168': ('', ACC, 'q'), 'gmas2100': (NERO, GOMMA, 'otto'),
+LOOK = {'f91w': ('', GOMMA, 'q'), 'a168': ('', ACC, 'q'), 'gmas2100': ('#36425f', GOMMA, 'otto'),
  'srpj81': (NERO, ACC, 'field'), 'khaki': (NERO, ACC, 'field'), 'murph': (NERO, ACC, 'field'), 'garrison': (NERO, NATO, 'field'), 'laco39': (NERO, PELLE, 'field'),
  'promaster37': (NERO, GOMMA, 'diver'), 'skx38': (NERO, ACC, 'diver'), 'ny0040': (NERO, GOMMA, 'diver'), 'mako40': (BLU, ACC, 'diver'),
  'efk200': (BLU, ACC, 'giorno'), 'tsuyosa': ('#2c6b4f', ACC, 'giorno'), 'prx': (BLU, ACC, 'giorno'), 'prxauto': (BLU, ACC, 'giorno'), 'snxs': (NERO, ACC, 'giorno'),
- 'bambino': (CREMA, PELLE, 'elegante'), 'maxbill': (ARG, GOMMA, 'elegante'), 'marlin': (ARG, GOMMA, 'elegante'), 'cocktail': ('#1f5a44', PELLE, 'elegante')}
+ 'bambino': (CREMA, PELLE, 'elegante'), 'maxbill': (ARG, PELLE, 'elegante'), 'marlin': (ARG, GOMMA, 'elegante'), 'cocktail': ('#1f5a44', PELLE, 'elegante')}
 
 def draw(d, l, look):
     q, s, k = look; r = d / 2; y = l / 2; lw = d * .5; B = '#26363b'; o = []
