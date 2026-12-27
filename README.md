@@ -19,4 +19,4 @@ Dominio: `guidaperpolsipiccoli.it` (registrato su Regery)
 
 ## Foto
 
-Metti una foto tua in `foto/<id>.jpg` (gli id sono in `sorgenti/genera.py`, per esempio `ny0040`) e rilancia `python3 sorgenti/genera.py`: compare da sola nella scheda e sostituisce quella attuale. Le altre foto sono fotogrammi dei video del canale o immagini libere di Wikimedia Commons, con autore e licenza nella scheda. Non usare foto prese da Amazon o dai siti dei marchi.
+Metti una foto tua in `foto/<id>.jpg` (gli id sono in `sorgenti/genera.py`, per esempio `ny0040`) e rilancia `python3 sorgenti/genera.py`: compare da sola nella scheda e sostituisce quella attuale. Le immagini di prodotto fornite da Claudio sono in `prodotto/<id>.jpg`: se ne togli una e rilanci, la scheda torna alla foto precedente o al disegno. Le altre foto sono fotogrammi dei video del canale o immagini libere di Wikimedia Commons, con autore e licenza nella scheda. Per le immagini di prodotto serve il permesso di chi ne ha i diritti; quelle di Amazon non sono ammesse dal programma di affiliazione.

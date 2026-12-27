@@ -15,11 +15,11 @@ W = [
   'Quadrante leggibile, giorno e data, misura da orologio militare classico. Con un NATO cambia faccia.',
   'È spesso 12,5 mm: sotto un polsino stretto si nota.', CD + '2026/11/15/seiko-5-srpj81k1-il-field-compatto-che-merita-attenzione/', 'https://www.seikowatches.com/us-en/products/5sports/srpj81', 'c'),
  ('khaki', 'Hamilton Khaki Field Mechanical 38 mm', 'field', 3, 38, 47, 9.5, '50 m', 'Carica manuale, 80 ore',
-  [('H69439931', 'nero, NATO'), ('H69439910', 'bianco, tessuto'), ('H69439531', 'nero, pelle')],
+  [('H69439131', 'nero, bracciale'), ('H69439931', 'nero, NATO'), ('H69439910', 'bianco, tessuto'), ('H69439531', 'nero, pelle')],
   'È sottile, quindi sta basso sul polso. La carica manuale è un piccolo rito quotidiano.',
   'Le anse sono lunghe per un 38 mm: provalo se il tuo polso è sotto i 16,5 cm.', None, 'https://hiconsumption.com/watches/hamilton-khaki-field-mechanical-38mm-watch-review/', 'c'),
  ('murph', 'Hamilton Khaki Field Murph 38 mm', 'field', 3, 38, 44.7, 11.1, '100 m', 'Automatico H-10, 80 ore',
-  [('H70405730', 'nero, pelle'), ('H70405130', 'nero, bracciale'), ('H70405710', 'bianco, pelle')],
+  [('H70405130', 'nero, bracciale'), ('H70405730', 'nero, pelle'), ('H70405710', 'bianco, pelle')],
   'È il modello legato a Interstellar, in misura da polso normale e con 80 ore di carica.',
   'A me non è scattata la scintilla: nel video spiego perché. Provalo prima di comprarlo.', CD + '2026/12/06/hamilton-murph-38mm-non-mi-piaciuto/', 'https://hiconsumption.com/watches/hamilton-khaki-field-murph-38mm-bracelet-review/', 'c'),
  ('promaster37', 'Citizen Promaster Dive 37 mm', 'diver', 2, 36.5, 43, 11.6, '200 m', 'Eco-Drive solare, senza cambio batteria',
@@ -71,11 +71,11 @@ W = [
   'Più elegante dell’F-91W, con bracciale in acciaio regolabile senza attrezzi e quadrante che si illumina.',
   'La cassa è in resina cromata e il bracciale leggero può pizzicare i peli.', None, 'https://bdgastore.com/products/a168wa-1q', 'q'),
  ('mako40', 'Orient Mako 40', 'diver', 2, 39.9, 46.5, 12.8, '200 m', 'Automatico F6722, circa 40 ore',
-  [('RA-AC0Q01B', 'nero'), ('RA-AC0Q02L', 'blu'), ('RA-AC0Q03S', 'altro colore'), ('RA-AC0Q05P', 'albicocca, pelle')],
+  [('RA-AC0Q02L', 'blu'), ('RA-AC0Q01B', 'nero'), ('RA-AC0Q03S', 'altro colore'), ('RA-AC0Q05P', 'albicocca, pelle')],
   'Zaffiro, corona a vite e 200 metri veri: molta sostanza per la cifra.',
   'È il diver più spesso della lista, e su 16,5 cm è al limite.', None, 'https://orientwatch.co.uk/en_GB/brands/orient/orient-mako-40/p/RA-AC0Q02L', 'c'),
  ('snxs', 'Seiko 5 Sports SNXS 37 mm', 'giorno', 2, 37.4, 44.7, 12.5, '100 m', 'Automatico 4R36, circa 41 ore',
-  [('SRPK87K1', 'blu'), ('SRPK89K1', 'nero'), ('SRPK91K1', 'avorio')],
+  [('SRPK89K1', 'nero'), ('SRPK87K1', 'blu'), ('SRPK91K1', 'avorio')],
   'Il piccolo Seiko di tutti i giorni in versione aggiornata: giorno, data e corona nascosta a ore 4.',
   'Vetro Hardlex, non zaffiro, e 12,5 mm di spessore si sentono.', None, 'https://monochrome-watches.com/introducing-new-improved-seiko-5-sports-snxs-series-srpk87-srpk89-srpk91-specs-price', 'c'),
  ('maxbill', 'Junghans Max Bill 34 mm', 'elegante', 3, 34, 37.4, 9, 'solo schizzi', 'Carica manuale J805.1',
@@ -100,9 +100,9 @@ e = html.escape
 NERO, BLU, ARG, CREMA = '#1d2629', '#1f4468', '#dfe3e2', '#f2ead6'
 ACC, PELLE, NATO, GOMMA = '#aab4b7', '#7a4a2b', '#59634a', '#2b3437'
 LOOK = {'f91w': ('', GOMMA, 'q'), 'a168': ('', ACC, 'q'), 'gmas2100': (NERO, GOMMA, 'otto'),
- 'srpj81': (NERO, ACC, 'field'), 'khaki': (NERO, NATO, 'field'), 'murph': (NERO, PELLE, 'field'), 'garrison': (NERO, NATO, 'field'), 'laco39': (NERO, PELLE, 'field'),
+ 'srpj81': (NERO, ACC, 'field'), 'khaki': (NERO, ACC, 'field'), 'murph': (NERO, ACC, 'field'), 'garrison': (NERO, NATO, 'field'), 'laco39': (NERO, PELLE, 'field'),
  'promaster37': (NERO, GOMMA, 'diver'), 'skx38': (NERO, ACC, 'diver'), 'ny0040': (NERO, GOMMA, 'diver'), 'mako40': (BLU, ACC, 'diver'),
- 'efk200': (BLU, ACC, 'giorno'), 'tsuyosa': ('#2c6b4f', ACC, 'giorno'), 'prx': (BLU, ACC, 'giorno'), 'prxauto': (BLU, ACC, 'giorno'), 'snxs': (BLU, ACC, 'giorno'),
+ 'efk200': (BLU, ACC, 'giorno'), 'tsuyosa': ('#2c6b4f', ACC, 'giorno'), 'prx': (BLU, ACC, 'giorno'), 'prxauto': (BLU, ACC, 'giorno'), 'snxs': (NERO, ACC, 'giorno'),
  'bambino': (CREMA, PELLE, 'elegante'), 'maxbill': (ARG, GOMMA, 'elegante'), 'marlin': (ARG, GOMMA, 'elegante'), 'cocktail': ('#1f5a44', PELLE, 'elegante')}
 
 def draw(d, l, look):
@@ -152,6 +152,7 @@ def foto(i, n):
     """Restituisce (immagine, credito). Una foto propria in foto/<id>.jpg ha la precedenza."""
     base = f'alt="{e(n)}" loading="lazy" decoding="async" referrerpolicy="no-referrer"'
     if (QUI.parent / 'foto' / f'{i}.jpg').exists(): return f'<img src="foto/{i}.jpg" {base}>', 'Foto mia'
+    if (QUI.parent / 'prodotto' / f'{i}.jpg').exists(): return f'<img src="prodotto/{i}.jpg" {base}>', f'Immagine di prodotto: {e(n.split(" ")[0])}'
     if i in VIDEO:
         v, k, x, y, f_ = VIDEO[i]; z = 100 / f_
         return f'<img class="rit" src="https://i.ytimg.com/vi/{v}/maxres{k}.jpg" {base} style="width:{z:.1f}%;left:{50 - x * z:.1f}%;top:{50 - y * z * .5625:.1f}%">', f'Foto dal <a href="https://www.youtube.com/watch?v={v}">mio video</a>'
