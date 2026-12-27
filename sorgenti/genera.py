@@ -29,7 +29,7 @@ W = [
  ('skx38', 'Seiko 5 Sports SKX 38 mm', 'diver', 2, 38, 44.2, 12.1, '100 m', 'Automatico 4R36, circa 41 ore',
   [('SRPK29K1', 'nero'), ('SRPK31K1', 'crema, ghiera verde'), ('SRPK33K1', 'verde acqua'), ('SRPK35K1', 'arancio')],
   'L’aspetto dello storico SKX con le proporzioni giuste. Ansa da 20 mm: trovi cinturini ovunque.',
-  'Sembra un diver ma non lo è: 100 metri e corona a pressione. Va bene per il mare, non per le immersioni.', None, 'https://fratellowatches.com/hands-on-the-new-38mm-seiko-5-sports-skx-sports-style-a-closer-look-at-the-srpk29-srpk31-srpk33-and-srpk35', 'c'),
+  'Sembra un diver ma non lo è: 100 metri e corona a pressione. Va bene per il mare, non per le immersioni.', CD + '2026/03/08/seiko-5-38mm-srpk29k1-il-piccolo-diver-dimenticato-da-molti/', 'https://fratellowatches.com/hands-on-the-new-38mm-seiko-5-sports-skx-sports-style-a-closer-look-at-the-srpk29-srpk31-srpk33-and-srpk35', 'c'),
  ('ny0040', 'Citizen Promaster NY0040', 'diver', 2, 41.9, 47.3, 12, '200 m', 'Automatico, giorno e data',
   [('NY0040-09EE', 'nero, gomma')],
   'Sulla carta è troppo grande, al polso no: la lunghezza è contenuta e la corona a sinistra non preme sulla mano. È nella mia collezione.',
@@ -41,7 +41,7 @@ W = [
  ('tsuyosa', 'Citizen Tsuyosa 37 mm', 'giorno', 2, 37, 43, 11.5, '50 m', 'Automatico 8210, circa 42 ore',
   [('NJ0200-50X', 'verde'), ('NJ0200-50M', 'blu scuro'), ('NJ0200-50L', 'altro colore'), ('NJ0200-50Z', 'altro colore')],
   'Bracciale integrato, vetro zaffiro e colori allegri. È il protagonista del video più visto del canale.',
-  'Le fonti danno da 41,9 a 46,2 mm da ansa ad ansa, secondo come misurano il bracciale: provalo.', None, 'https://teddybaldassarre.com/blogs/watches/citizen-tsuyosa-review', 'c'),
+  'Le fonti danno da 41,9 a 46,2 mm da ansa ad ansa, secondo come misurano il bracciale: provalo.', CD + '2025/04/27/citizen-tsuyosa-37mm-la-misura-perfetta-per-me-si/', 'https://teddybaldassarre.com/blogs/watches/citizen-tsuyosa-review', 'c'),
  ('prx', 'Tissot PRX 35 mm quarzo', 'giorno', 2, 35, 39, 10, '100 m', 'Quarzo svizzero',
   [('T137.210.11.041.00', 'blu scuro'), ('T137.210.11.351.00', 'azzurro')],
   'Linea anni Settanta, vetro zaffiro e bracciale a sgancio rapido. Tra i più comodi sotto i 16 cm.',
@@ -87,9 +87,9 @@ W = [
   'Riedizione di un Timex degli anni Sessanta: il modo più accessibile per avere un elegante a carica manuale.',
   'Vetro acrilico, che si graffia. La lunghezza è quella dichiarata per la versione al quarzo da 34 mm.', None, 'https://the-gadgeteer.com/2026/10/11/timex-marlin-quartz-34mm-stainless-steel-bracelet-watch/', 'c'),
  ('cocktail', 'Seiko Presage Cocktail Time 38,5 mm', 'elegante', 2, 38.5, 45.4, 11.8, '50 m', 'Automatico 4R35, circa 41 ore',
-  [('SRPE43J1', 'blu'), ('SRPE41J1', 'altro colore')],
+  [('SRPE45J1', 'verde'), ('SRPE43J1', 'blu'), ('SRPE41J1', 'altro colore')],
   'Il quadrante è il motivo per comprarlo: cambia con la luce. In questa misura è più adatto a noi del 40,5 mm.',
-  'Vetro Hardlex, e il quadrante lucido è meno leggibile al sole.', None, 'https://www.seikowatches.com/us-en/products/presage/srpe41j1', 'c'),
+  'Vetro Hardlex, e il quadrante lucido è meno leggibile al sole.', CD + '2025/06/29/seiko-srpe45j1-come-cambia-con-un-nuovo-cinturino-piu-versatile-e-ancora-piu-ico/', 'https://www.seikowatches.com/us-en/products/presage/srpe41j1', 'c'),
 ]
 CAT = [('giorno', 'Tutti i giorni'), ('field', 'Field e pilota'), ('diver', 'Diver e sportivi'), ('elegante', 'Eleganti'), ('digitale', 'Digitali')]
 BUD = {1: 'fino a 50 €', 2: 'circa 100-400 €', 3: 'oltre 400 €'}
@@ -103,7 +103,7 @@ LOOK = {'f91w': ('', GOMMA, 'q'), 'a168': ('', ACC, 'q'), 'gmas2100': (NERO, GOM
  'srpj81': (NERO, ACC, 'field'), 'khaki': (NERO, NATO, 'field'), 'murph': (NERO, PELLE, 'field'), 'garrison': (NERO, NATO, 'field'), 'laco39': (NERO, PELLE, 'field'),
  'promaster37': (NERO, GOMMA, 'diver'), 'skx38': (NERO, ACC, 'diver'), 'ny0040': (NERO, GOMMA, 'diver'), 'mako40': (BLU, ACC, 'diver'),
  'efk200': (BLU, ACC, 'giorno'), 'tsuyosa': ('#2c6b4f', ACC, 'giorno'), 'prx': (BLU, ACC, 'giorno'), 'prxauto': (BLU, ACC, 'giorno'), 'snxs': (BLU, ACC, 'giorno'),
- 'bambino': (CREMA, PELLE, 'elegante'), 'maxbill': (ARG, GOMMA, 'elegante'), 'marlin': (ARG, GOMMA, 'elegante'), 'cocktail': ('#6f9cc0', PELLE, 'elegante')}
+ 'bambino': (CREMA, PELLE, 'elegante'), 'maxbill': (ARG, GOMMA, 'elegante'), 'marlin': (ARG, GOMMA, 'elegante'), 'cocktail': ('#1f5a44', PELLE, 'elegante')}
 
 def draw(d, l, look):
     q, s, k = look; r = d / 2; y = l / 2; lw = d * .5; B = '#26363b'; o = []
@@ -135,9 +135,31 @@ def draw(d, l, look):
     o += [seg(0, R * .5, 304, w + .3, c), seg(0, R * .74, 48, w, c), seg(-R * .18, R * .78, 200, .4, '#e07a3a' if not chiaro else '#c74a06'), f'<circle r="1.1" fill="{c}"/>']
     return '<g>' + ''.join(o) + '</g>'
 
+# Foto usabili: fotogrammi dei video del canale (video, fotogramma, centro x, centro y, larghezza del ritaglio)
+VIDEO = {'efk200': ('H7iKItlIQ10', 2, .607, .403, .30), 'murph': ('5HBz2CdSRS4', 2, .4375, .557, .41), 'srpj81': ('NVi0ttrIBRU', 2, .733, .566, .28),
+ 'tsuyosa': ('trhWdbosSKc', 2, .457, .489, .32), 'skx38': ('o4CxQjrjbLg', 2, .556, .455, .28), 'cocktail': ('ZnR7tZ-oEwU', 2, .483, .472, .28)}
+# e immagini con licenza libera da Wikimedia Commons (cartella, nome del file, autore, licenza)
+BYSA = ('CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/deed.it')
+COMMONS = {'f91w': ('9/93', 'Casio_F-91W_watch_(2023)_(front_closeup_-_time)_(minor_retouch).jpg', 'Multicherry', BYSA),
+ 'ny0040': ('c/ce', 'Citizen_Promaster_Automatic_NY0040-09EE_Diver_200_m.jpg', 'Pittigrilli', BYSA),
+ 'khaki': ('4/4a', 'Hamilton_Khaki_Field_Mechanical_39.jpg', 'Giordano Tonelli', BYSA),
+ 'prxauto': ('3/39', 'Tissot_PRX_35mm.jpg', 'Soulreaper', BYSA),
+ 'gmas2100': ('9/99', 'Casio_G-Shock_s-2100-5611.jpg', 'StealthREL', BYSA),
+ 'maxbill': ('a/a9', 'Junghans_Max_Bill_Uhr.jpg', 'Uhrenfabrik Junghans', ('CC0', 'https://creativecommons.org/publicdomain/zero/1.0/deed.it'))}
+INTERE = ('gmas2100', 'maxbill')  # file piccoli: niente miniatura da 960 px
+
 def foto(i, n):
-    # Una foto propria in foto/<id>.jpg compare da sola in cima alla scheda.
-    return f'<img src="foto/{i}.jpg" alt="{e(n)}, foto mia" loading="lazy">' if (QUI.parent / 'foto' / f'{i}.jpg').exists() else ''
+    """Restituisce (immagine, credito). Una foto propria in foto/<id>.jpg ha la precedenza."""
+    base = f'alt="{e(n)}" loading="lazy" decoding="async" referrerpolicy="no-referrer"'
+    if (QUI.parent / 'foto' / f'{i}.jpg').exists(): return f'<img src="foto/{i}.jpg" {base}>', 'Foto mia'
+    if i in VIDEO:
+        v, k, x, y, f_ = VIDEO[i]; z = 100 / f_
+        return f'<img class="rit" src="https://i.ytimg.com/vi/{v}/maxres{k}.jpg" {base} style="width:{z:.1f}%;left:{50 - x * z:.1f}%;top:{50 - y * z * .5625:.1f}%">', f'Foto dal <a href="https://www.youtube.com/watch?v={v}">mio video</a>'
+    if i in COMMONS:
+        d, nome, chi, (lic, url) = COMMONS[i]; q = U.quote(nome, safe='')
+        src = f'https://upload.wikimedia.org/wikipedia/commons/{d}/{q}' if i in INTERE else f'https://upload.wikimedia.org/wikipedia/commons/thumb/{d}/{q}/960px-{q}'
+        return f'<img src="{src}" {base}>', f'<a href="https://commons.wikimedia.org/wiki/File:{q}">Foto</a> di {e(chi)}, <a href="{url}">{lic}</a>, ritagliata'
+    return '', ''
 
 def link(i, n, r):
     return e(dp('B0006FL72E') if i == 'ny0040' else az(n.split(' ')[0] + ' ' + r))
@@ -146,16 +168,20 @@ def card(w):
     i, n, c, b, d, l, t, wr, mv, refs, si, no, vid, src, sh = w
     rr = ''.join(f'<li><a href="{link(i, n, r)}" rel="sponsored nofollow noopener" target="_blank"><b>{e(r)}</b> <span>{e(col)}</span></a></li>' for r, col in refs)
     v = f'<a href="{vid}">Guarda il mio video</a> · ' if vid else ''
+    img, credito = foto(i, n)
+    svg = f'<svg viewBox="{"-24 -32 48 64" if img else "-50 -32 100 64"}" {"preserveAspectRatio=\'xMidYMid slice\' " if img else ""}role="img" aria-label="Disegno in scala di un orologio con le misure del {e(n)}, su un polso"><rect class="arm" x="-50" width="100" y="-27.2" height="54.5"/>{draw(d, l, LOOK[i])}</svg>'
+    testa = f'<div class="testa"><div class="ft">{img}</div>{svg}</div>' if img else svg
+    credito = f'<br>{credito}' if credito else ''
     badge = '<span class="tag">Provato sul canale</span>' if vid or i in ('tsuyosa', 'skx38') else ''
     return f'''<article class="card" id="{i}" data-c="{c}" data-b="{b}" data-l="{l}">
-{foto(i, n)}<svg viewBox="-50 -32 100 64" role="img" aria-label="Disegno in scala di un orologio con le misure del {e(n)}, su un polso"><rect class="arm" x="-50" width="100" y="-27.2" height="54.5"/>{draw(d, l, LOOK[i])}</svg>
+{testa}
 <div class="in"><h3>{e(n)}</h3><p class="fit" aria-live="polite">Adatto a 16,5 cm</p>{badge}
 <dl><div><dt>Diametro</dt><dd>{f(d)} mm</dd></div><div><dt>Ansa-ansa</dt><dd>{f(l)} mm</dd></div><div><dt>Spessore</dt><dd>{f(t)} mm</dd></div><div><dt>Acqua</dt><dd>{wr}</dd></div></dl>
 <p class="mv">{e(mv)}. Budget: {BUD[b]}.</p>
 <p>{e(si)}</p><p class="no"><b>Il difetto:</b> {e(no)}</p>
 <a class="vedi" href="{link(i, n, refs[0][0])}" rel="sponsored nofollow noopener" target="_blank">Foto e prezzo su Amazon</a>
 <h4>Referenze</h4><ul class="refs">{rr}</ul>
-<p class="src">{v}<a href="{src}">Fonte delle misure</a></p></div></article>'''
+<p class="src">{v}<a href="{src}">Fonte delle misure</a>{credito}</p></div></article>'''
 
 secs = ''.join(f'<section class="grp" data-g="{k}"><h2>{t}</h2><div class="cards">' + ''.join(card(w) for w in W if w[2] == k) + '</div></section>' for k, t in CAT)
 rows = ''.join(f'<tr data-l="{w[5]}"><td class="name"><a href="#{w[0]}">{e(w[1])}</a></td><td>{f(w[4])}</td><td>{f(w[5])}</td><td>{f(w[6])}</td></tr>' for w in sorted(W, key=lambda w: w[5]))

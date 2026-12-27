@@ -70,7 +70,7 @@ input[type=range]{width:100%;height:44px;accent-color:#c74a06}.pol p{margin:0}
 button,select{font:500 16px Barlow,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--sea);background:var(--bg);color:var(--ink);cursor:pointer}
 button[aria-pressed=true]{background:var(--sea);color:#fff}.solo{display:flex;align-items:center;gap:8px;min-height:44px}.solo input{width:22px;height:22px;accent-color:#c74a06}
 .grp{padding:26px 0 8px}.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:22px;margin-top:16px}
-.card{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg)}.card>svg{display:block;width:100%;background:var(--pale)}.card>img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.card{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg)}.card>svg{display:block;width:100%;background:var(--pale)}.testa{display:grid;grid-template-columns:1.6fr 1fr}.ft{position:relative;overflow:hidden;aspect-ratio:1;background:var(--pale)}.ft img{display:block;width:100%;height:100%;object-fit:cover}.ft .rit{position:absolute;height:auto;max-width:none;object-fit:fill}.testa svg{display:block;width:100%;height:100%;background:var(--pale)}
 .vedi{display:flex;align-items:center;justify-content:center;min-height:46px;margin:14px 0 4px;border-radius:8px;background:var(--sea);color:#fff;font-weight:700;text-decoration:none}.vedi:hover{text-decoration:underline}.in{padding:16px 18px 12px}
 .fit{font-weight:700;margin:6px 0}.fit::before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:8px;background:#17826b}.fit.m::before{background:#e39b00}.fit.n::before{background:#c9302c}
 .tag{display:inline-block;background:var(--or);color:var(--bg);font-weight:700;font-size:14px;padding:2px 9px;border-radius:5px}
@@ -82,7 +82,7 @@ dl{display:grid;grid-template-columns:1fr 1fr;gap:6px 16px;margin:12px 0}dl div{
 <div class="filtri" role="group" aria-label="Filtra i modelli">{{CHIPS}}
 <label for="budget" class="solo">Budget <select id="budget"><option value="0">qualsiasi</option><option value="1">fino a 50 €</option><option value="2">fino a 400 €</option><option value="3">oltre 400 €</option></select></label>
 <label class="solo"><input type="checkbox" id="adatti"> Solo comodi per me</label></div>
-<p class="mv">Le illustrazioni sono disegni in scala: mostrano ingombro e stile, non i dettagli del modello. Le foto vere le trovi su Amazon.</p>
+<p class="mv">I disegni sono in scala sul tuo polso: mostrano ingombro e stile, non i dettagli del modello.</p>
 <p id="vuoto" hidden>Nessun modello con questi filtri. Allarga il budget o togli «Solo comodi per me».</p>
 {{SECS}}
 </main>
@@ -101,7 +101,7 @@ table{border-collapse:collapse;width:100%;margin-top:14px}th,td{text-align:right
 <li><a href="{{BARRE}}" rel="sponsored nofollow noopener" target="_blank"><b>Attrezzo per barrette</b></a>: per cambiare cinturino senza graffiare le anse.</li>
 <li><a href="{{CAL}}" rel="sponsored nofollow noopener" target="_blank"><b>Calibro digitale</b></a>: per misurare un orologio usato, o quello che già ti sta bene.</li></ul></section>
 </div></div>
-<footer class="w"><p>Una guida di <a href="https://chronodaddy.it">Chronodaddy</a>, dicembre 2026. «Provato sul canale» indica i modelli che ho avuto o mostrato in un video; gli altri li ho scelti su misure e recensioni. Le misure arrivano dalle fonti indicate e possono variare di qualche decimo.</p><p>Questa pagina non usa cookie. La misura del polso resta solo sul tuo dispositivo. I link ad Amazon portano a un sito esterno con le sue regole sulla privacy. Contatti: <a href="mailto:chronodaddy@mrclaus.xyz">chronodaddy@mrclaus.xyz</a></p></footer>
+<footer class="w"><p>Una guida di <a href="https://chronodaddy.it">Chronodaddy</a>, dicembre 2026. «Provato sul canale» indica i modelli che ho avuto o mostrato in un video; gli altri li ho scelti su misure e recensioni. Le misure arrivano dalle fonti indicate e possono variare di qualche decimo.</p><p>Questa pagina non usa cookie propri. Le foto arrivano da YouTube e Wikimedia Commons, che ricevono il tuo indirizzo IP come per qualsiasi immagine caricata dal loro sito. La misura del polso resta solo sul tuo dispositivo. I link ad Amazon portano a un sito esterno con le sue regole sulla privacy. Contatti: <a href="mailto:chronodaddy@mrclaus.xyz">chronodaddy@mrclaus.xyz</a></p></footer>
 
 <script>
 {
