@@ -22,6 +22,10 @@ W = [
   [('H70405130', 'nero, bracciale'), ('H70405730', 'nero, pelle'), ('H70405710', 'bianco, pelle')],
   'È il modello legato a Interstellar, in misura da polso normale e con 80 ore di carica.',
   'A me non è scattata la scintilla: nel video spiego perché. Provalo prima di comprarlo.', CD + '2026/12/06/hamilton-murph-38mm-non-mi-piaciuto/', 'https://hiconsumption.com/watches/hamilton-khaki-field-murph-38mm-bracelet-review/', 'c'),
+ ('cmk100', 'Casio CMK-100 38 mm', 'field', 2, 38, 44.7, 11.4, '100 m', 'Automatico giapponese a 21 rubini, circa 42 ore',
+  [('CMK-100TD-1AER', 'nero, bracciale in titanio'), ('CMK-100TC-1A', 'nero, tessuto'), ('CMK-100TL-1A', 'nero, pelle')],
+  'Cassa in titanio, vetro zaffiro e corona a vite. Con il bracciale, anche lui in titanio, pesa 98 grammi in tutto.',
+  'Con 11,4 mm di spessore su 38 di diametro sembra un po’ alto. La precisione dichiarata va da −20 a +40 secondi al giorno.', None, 'https://www.casio.com/europe/watches/casio/product.CMK-100TD-1A/', 'c'),
  ('promaster37', 'Citizen Promaster Dive 37 mm', 'diver', 2, 36.5, 43, 11.6, '200 m', 'Eco-Drive solare, senza cambio batteria',
   [('EO2020-08E', 'nero'), ('EO2028-06L', 'blu'), ('EO2023-00A', 'oro rosa, quadrante argento')],
   'Un vero subacqueo da 200 metri in formato compatto. Lo prendi dal cassetto e segna l’ora giusta.',
@@ -104,7 +108,7 @@ e = html.escape
 NERO, BLU, ARG, CREMA = '#1d2629', '#1f4468', '#dfe3e2', '#f2ead6'
 ACC, PELLE, NATO, GOMMA = '#aab4b7', '#7a4a2b', '#59634a', '#2b3437'
 LOOK = {'f91w': ('', GOMMA, 'q'), 'a168': ('', ACC, 'q'), 'gmas2100': ('#36425f', GOMMA, 'otto'),
- 'srpj81': (NERO, ACC, 'field'), 'khaki': (NERO, ACC, 'field'), 'murph': (NERO, ACC, 'field'), 'garrison': (NERO, NATO, 'field'), 'laco39': (NERO, PELLE, 'field'),
+ 'srpj81': (NERO, ACC, 'field'), 'khaki': (NERO, ACC, 'field'), 'murph': (NERO, ACC, 'field'), 'cmk100': (NERO, ACC, 'field'), 'garrison': (NERO, NATO, 'field'), 'laco39': (NERO, PELLE, 'field'),
  'promaster37': (NERO, GOMMA, 'diver'), 'skx38': (NERO, ACC, 'diver'), 'ny0040': (NERO, GOMMA, 'diver'), 'mako40': (BLU, ACC, 'diver'), 'wd1980': (NERO, NERO, 'diver'),
  'efk200': (BLU, ACC, 'giorno'), 'tsuyosa': ('#2c6b4f', ACC, 'giorno'), 'prx': (BLU, ACC, 'giorno'), 'prxauto': (BLU, ACC, 'giorno'), 'snxs': (NERO, ACC, 'giorno'),
  'bambino': (CREMA, PELLE, 'elegante'), 'maxbill': (ARG, PELLE, 'elegante'), 'marlin': (ARG, GOMMA, 'elegante'), 'cocktail': ('#1f5a44', PELLE, 'elegante')}
@@ -166,8 +170,11 @@ def foto(i, n):
         return f'<img src="{src}" {base}>', f'<a href="https://commons.wikimedia.org/wiki/File:{q}">Foto</a> di {e(chi)}, <a href="{url}">{lic}</a>, ritagliata'
     return '', ''
 
+# referenze con la pagina prodotto Amazon nota: le altre aprono una ricerca
+ASIN = {'NY0040-09EE': 'B0006FL72E', 'CMK-100TD-1AER': 'B0HR5SDWFM'}
+
 def link(i, n, r):
-    return e(dp('B0006FL72E') if i == 'ny0040' else az(n.split(' ')[0] + ' ' + r))
+    return e(dp(ASIN[r]) if r in ASIN else az(n.split(' ')[0] + ' ' + r))
 
 def card(w):
     i, n, c, b, d, l, t, wr, mv, refs, si, no, vid, src, sh = w
@@ -196,7 +203,7 @@ page = (QUI / 'modello.html').read_text(encoding='utf-8')
 for k, v in dict(SECS=secs, ROWS=rows, CHIPS=chips, H1=draw(36.4, 44.4, LOOK['srpj81']), H2=draw(41.9, 47.3, LOOK['ny0040']), H3=draw(41, 50, (NERO, ACC, 'diver')),
                  TROPIC='https://amzn.to/3GAelB9', CAL=e(az('calibro digitale 150 mm')), METRO=e(az('metro da sarta')), BARRE=e(az('kit barrette molla cinturino orologio'))).items():
     page = page.replace('{{' + k + '}}', v)
-assert len(W) == 22, 'aggiorna il numero dei modelli nei testi'
+assert len(W) == 23, 'aggiorna il numero dei modelli nei testi'
 assert '{{' not in page
 (QUI.parent / 'index.html').write_text(page, encoding='utf-8')
 print(len(page), len(W), sum(len(w[9]) for w in W))
