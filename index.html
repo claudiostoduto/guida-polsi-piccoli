@@ -79,6 +79,25 @@ dl{display:grid;grid-template-columns:1fr 1fr;gap:6px 16px;margin:12px 0}dl div{
 #vuoto{padding:24px 0}
 </style>
 <main class="w">
+<style>
+.segnala{margin:26px 0 10px}.segnala summary{display:flex;align-items:center;justify-content:center;gap:12px;min-height:72px;padding:14px 24px;border-radius:14px;background:#ffcf33;color:#12282d;font:700 clamp(24px,3.4vw,32px)/1.1 "Barlow Condensed",Impact,sans-serif;text-align:center;cursor:pointer;list-style:none}
+.segnala summary::-webkit-details-marker{display:none}.segnala summary:hover{background:#f7c114}.segnala summary::after{content:"+";font-size:1.2em}.segnala[open] summary{border-radius:14px 14px 0 0}.segnala[open] summary::after{content:"−"}
+.segnala form{border:2px solid #ffcf33;border-top:0;padding:18px;border-radius:0 0 14px 14px}.campi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.campi label{font-weight:700}
+.campi input{display:block;width:100%;min-height:48px;margin-top:4px;padding:0 12px;font:500 17px Barlow,sans-serif;border:1.5px solid var(--mut);border-radius:8px;background:var(--bg);color:var(--ink)}
+.segnala .manda{background:var(--sea);color:#fff;font-weight:700;min-height:48px;padding:0 24px;border-radius:8px;margin-top:14px}.segnala pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--pale);padding:12px;border-radius:8px;margin:10px 0}.segnala small{font-size:15px;color:var(--mut)}
+@media(max-width:760px){.campi{grid-template-columns:minmax(0,1fr)}}
+</style>
+<details class="segnala"><summary>Manca un orologio? Segnalamelo</summary>
+<form id="segnala">
+<div class="campi">
+<label>Marca<input name="marca" required maxlength="60" autocomplete="off" placeholder="Seiko"></label>
+<label>Modello<input name="modello" required maxlength="80" autocomplete="off" placeholder="5 Sports SKX 38 mm"></label>
+<label>Referenza, se la conosci<input name="referenza" maxlength="60" autocomplete="off" placeholder="SRPK29K1"></label>
+</div>
+<button class="manda">Prepara il messaggio</button>
+<p><small>Si apre la tua app di posta con il messaggio già scritto: devi solo premere invia. Userò il tuo indirizzo solo per risponderti.</small></p>
+<div id="esito" role="status" hidden><p>Non si è aperta la posta? Copia il messaggio e mandalo a <a href="mailto:chronodaddy@mrclaus.xyz">chronodaddy@mrclaus.xyz</a>.</p><pre id="testo"></pre><button type="button" id="copia">Copia il messaggio</button></div>
+</form></details>
 <div class="filtri" role="group" aria-label="Filtra i modelli"><button type="button" id="c-tutti" data-f="tutti" aria-pressed="true">Tutti</button><button type="button" id="c-giorno" data-f="giorno" aria-pressed="false">Tutti i giorni</button><button type="button" id="c-field" data-f="field" aria-pressed="false">Field e pilota</button><button type="button" id="c-diver" data-f="diver" aria-pressed="false">Diver e sportivi</button><button type="button" id="c-elegante" data-f="elegante" aria-pressed="false">Eleganti</button><button type="button" id="c-digitale" data-f="digitale" aria-pressed="false">Digitali</button>
 <label for="budget" class="solo">Budget <select id="budget"><option value="0">qualsiasi</option><option value="1">fino a 50 €</option><option value="2">fino a 400 €</option><option value="3">oltre 400 €</option></select></label>
 <label class="solo"><input type="checkbox" id="adatti"> Solo comodi per me</label></div>
@@ -293,6 +312,14 @@ r.addEventListener('input',()=>{try{localStorage.setItem(K,r.value)}catch{}draw(
 $('budget').addEventListener('change',draw);$('adatti').addEventListener('change',draw);
 document.querySelectorAll('[data-f]').forEach(b=>b.addEventListener('click',()=>{cat=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x==b));draw()}));
 draw();
+$('segnala').addEventListener('submit',e=>{
+  e.preventDefault();
+  const d=new FormData(e.target),v=k=>String(d.get(k)||'').replace(/\s+/g,' ').trim(),m=v('marca'),o=v('modello');
+  if(!m||!o){e.target.elements[m?'modello':'marca'].focus();return}
+  const t=`Ciao, ti segnalo un orologio per la guida.\n\nMarca: ${m}\nModello: ${o}\nReferenza: ${v('referenza')||'non la conosco'}`;
+  $('testo').textContent=t;$('esito').hidden=false;$('copia').textContent='Copia il messaggio';
+  location.href='mailto:chronodaddy@mrclaus.xyz?subject='+encodeURIComponent(`Segnalazione orologio: ${m} ${o}`)+'&body='+encodeURIComponent(t.replace(/\n/g,'\r\n'))});
+$('copia').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('testo').textContent);$('copia').textContent='Copiato'}catch{getSelection().selectAllChildren($('testo'));$('copia').textContent='Selezionato: ora copialo'}});
 }
 </script>
 </body></html>
